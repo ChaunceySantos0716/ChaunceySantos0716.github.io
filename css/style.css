@@ -289,7 +289,7 @@ body.has-dialog{overflow:hidden}
 
 .creds{position:relative;z-index:2;padding:clamp(3rem,8vh,5rem) var(--pad) clamp(5rem,12vh,8rem);max-width:1280px;margin:0 auto}
 .creds__label{font-family:var(--display);font-stretch:110%;font-weight:700;font-size:1.3rem;margin:0 0 1.1rem;color:var(--cream)}
-.certs{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:880px;gap:1rem;margin-bottom:clamp(3rem,7vw,4.5rem)}
+.certs{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-bottom:clamp(3rem,7vw,4.5rem)}
 .cert{display:flex;flex-direction:column;border-radius:24px;overflow:hidden;background:rgba(24,32,58,.45);border:1px solid rgba(241,236,226,.08);
   transition:border-color .3s,transform .5s var(--ease)}
 .cert:hover{border-color:rgba(210,174,98,.4);transform:translateY(-3px)}
